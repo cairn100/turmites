@@ -1,0 +1,4 @@
+RRRLLRRL escape 35357215 onset 34895127 period 118 displacement (1,1)
+RRRRLRLL escape 608643275 onset 607738417 period 996 displacement (4,-4)
+RRRRLRRR escape 669527664 onset 669446079 period 40 displacement (0,4)
+RRRRRLRR escape 803335136 onset 803237187 period 48 displacement (0,4)
