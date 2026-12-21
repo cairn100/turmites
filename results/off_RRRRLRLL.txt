@@ -1,0 +1,3 @@
+off(0,0) RRRRLRLL escape 608643275 onset 607738417 period 996 displacement (4,-4)
+off(1500,0) RRRRLRLL escape 608269775 onset 607738417 period 996 displacement (4,-4)
+off(-1500,900) RRRRLRLL escape 608878122 onset 607738417 period 996 displacement (4,-4)

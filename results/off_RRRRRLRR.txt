@@ -1,0 +1,3 @@
+off(0,0) RRRRRLRR escape 803335136 onset 803237187 period 48 displacement (0,4)
+off(1500,0) RRRRRLRR escape 322793987 NO-PERIOD(fast grower?)
+off(-1500,900) RRRRRLRR escape 322918453 NO-PERIOD(fast grower?)

@@ -1,0 +1,5 @@
+off(0,0) RRRLLRRL escape 35357215 onset 34895127 period 118 displacement (1,1)
+off(1500,0) RRRLLRRL escape 35180215 onset 34895127 period 118 displacement (1,1)
+off(-1500,900) RRRLLRRL escape 35276696 onset 34895127 period 118 displacement (1,1)
+off(700,-2000) RRRLLRRL escape 35274615 onset 34895127 period 118 displacement (1,1)
+off(-2500,-2500) RRRLLRRL escape 35652215 onset 34895127 period 118 displacement (1,1)

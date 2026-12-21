@@ -1,0 +1,4 @@
+x-wall / y-wall / corner test (21 Dec, RRRLLRRL, period 118, disp (1,1), onset 34895127):
+off(3000,-3000)  x-wall binds: simulated 35003215, escape_model.py 35003215
+off(-3000,3000)  y-wall binds: simulated 35028896, escape_model.py 35028896
+off(2500,2500)   corner:       simulated 35062215, escape_model.py 35062215
