@@ -1,0 +1,9 @@
+Rectangular-grid test, RRRLLRRL, centre start, run 2026-12-22 ~09:15Z. Predictions committed first (f378bad).
+grid       predicted  actual     onset     period
+8192x8192  35357215   35357215   34895127  118   (sanity)
+8192x4096  35141232   35141232   34895127  118   EXACT
+4096x8192  35115551   35115551   34895127  118   EXACT
+6000x8192  35227887   35227887   34895127  118   EXACT
+8192x5000  35194568   35194568   34895127  118   EXACT
+5000x7000  35168887   35168887   34895127  118   EXACT
+Onset and period unchanged on every grid shape. escape_model now 19/19 exact.
