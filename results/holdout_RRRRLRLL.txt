@@ -1,0 +1,4 @@
+prereg 22 Dec 03:08Z predictions: (-2000,-2500) 608031522; (2200,1700) 608095475; (-3000,300) 608728722
+RRRRLRLL escape 608031522 onset 607738417 period 996 displacement (4,-4)
+RRRRLRLL escape 608728722 onset 607738417 period 996 displacement (4,-4)
+RRRRLRLL escape 608095475 onset 607738417 period 996 displacement (4,-4)
