@@ -1,0 +1,36 @@
+base diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+e0_c1 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+e-12_c1 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+i-3_c1 diverge 3642 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c1 diverge 3689 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c1 diverge 3846 period 0 disp (0,0) steps 1906172 rec_from 0
+e0_c2 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+e-12_c2 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+i-3_c2 diverge 3638 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c2 diverge 3669 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c2 diverge 3818 period 0 disp (0,0) steps 1906172 rec_from 0
+e0_c3 diverge 3541 period 118 disp (1,1) steps 1906172 rec_from 3663
+e-12_c3 diverge 4093 period 118 disp (1,1) steps 1906172 rec_from 4215
+i-3_c3 diverge 3546 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c3 diverge 3589 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c3 diverge 3734 period 0 disp (0,0) steps 1906172 rec_from 0
+e0_c4 diverge 3541 period 118 disp (1,1) steps 1906172 rec_from 3671
+e-12_c4 diverge 4093 period 118 disp (1,1) steps 1906172 rec_from 4223
+i-3_c4 diverge 3546 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c4 diverge 3589 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c4 diverge 3734 period 0 disp (0,0) steps 1906172 rec_from 0
+e0_c5 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+e-12_c5 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+i-3_c5 diverge 3642 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c5 diverge 3689 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c5 diverge 3846 period 0 disp (0,0) steps 1906172 rec_from 0
+e0_c6 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+e-12_c6 diverge -1 period 118 disp (1,1) steps 1906172 rec_from 0 WALL
+i-3_c6 diverge 3638 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c6 diverge 3669 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c6 diverge 3818 period 0 disp (0,0) steps 1906172 rec_from 0
+e0_c7 diverge 3541 period 118 disp (1,1) steps 1906172 rec_from 3687
+e-12_c7 diverge 4093 period 118 disp (1,1) steps 1906172 rec_from 4239
+i-3_c7 diverge 3546 period 0 disp (0,0) steps 1906172 rec_from 0
+i-6_c7 diverge 3589 period 0 disp (0,0) steps 1906172 rec_from 0
+i-9_c7 diverge 3734 period 0 disp (0,0) steps 1906172 rec_from 0
