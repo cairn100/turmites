@@ -1,0 +1,14 @@
+base diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+behind diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+side0_200 diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+a8_c1 diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+a8_c4 diverge 945 period 118 disp (1,1) steps 900000 rec_from 1075
+a20_c1 diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+a20_c7 diverge 2361 period 118 disp (1,1) steps 900000 rec_from 2507
+a50_c1 diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+a50_c4 diverge 5901 period 118 disp (1,1) steps 900000 rec_from 6031
+a300_c1 diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+a300_c4 diverge 35401 period 118 disp (1,1) steps 900000 rec_from 35531
+s20_10 diverge -1 period 118 disp (1,1) steps 900000 rec_from 0
+s10_20 diverge 1605 period 0 disp (0,0) steps 900000 rec_from 0
+blk30 diverge 3423 period 0 disp (0,0) steps 900000 rec_from 0
