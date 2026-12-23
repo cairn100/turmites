@@ -1,0 +1,24 @@
+PH=29 shift=7
+base diverge -1 period 118 disp (1,1) steps 300000 rec_from 0
+e0_c4 diverge 3276 period 118 disp (1,1) steps 300000 rec_from 3406
+e-12_c4 diverge 3828 period 118 disp (1,1) steps 300000 rec_from 3958
+e0_c7 diverge 3276 period 118 disp (1,1) steps 300000 rec_from 3422
+e-12_c7 diverge 3828 period 118 disp (1,1) steps 300000 rec_from 3974
+i-6_c4 diverge 3324 period 0 disp (0,0) steps 300000 rec_from 0
+i-6_c7 diverge 3324 period 0 disp (0,0) steps 300000 rec_from 0
+PH=59 shift=7
+base diverge -1 period 118 disp (1,1) steps 300000 rec_from 0
+e0_c4 diverge 3128 period 118 disp (1,1) steps 300000 rec_from 3258
+e-12_c4 diverge 3680 period 118 disp (1,1) steps 300000 rec_from 3810
+e0_c7 diverge 3128 period 118 disp (1,1) steps 300000 rec_from 3274
+e-12_c7 diverge 3680 period 118 disp (1,1) steps 300000 rec_from 3826
+i-6_c4 diverge 3176 period 0 disp (0,0) steps 300000 rec_from 0
+i-6_c7 diverge 3176 period 0 disp (0,0) steps 300000 rec_from 0
+PH=88 shift=10
+base diverge -1 period 118 disp (1,1) steps 300000 rec_from 0
+e0_c4 diverge 2981 period 118 disp (1,1) steps 300000 rec_from 3111
+e-12_c4 diverge 3533 period 118 disp (1,1) steps 300000 rec_from 3663
+e0_c7 diverge 2981 period 118 disp (1,1) steps 300000 rec_from 3127
+e-12_c7 diverge 3533 period 118 disp (1,1) steps 300000 rec_from 3679
+i-6_c4 diverge 3029 period 0 disp (0,0) steps 300000 rec_from 0
+i-6_c7 diverge 3029 period 0 disp (0,0) steps 300000 rec_from 0
